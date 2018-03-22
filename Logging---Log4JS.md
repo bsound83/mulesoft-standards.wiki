@@ -3,7 +3,7 @@
 ## Slack
 Adding MuleSoft Log to Slack. <br/>
 channel="#mule-activity" <br/>
-webhookUrl="https://hooks.slack.com/services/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"
+webhookUrl="${webhook-url}"
 
 1. Add Maven Dependency <br/>
  ```
@@ -24,7 +24,7 @@ webhookUrl="https://hooks.slack.com/services/T6KLXTK5X/B70LWPFGF/Rpn0mi0HMrIHzxy
     ...
     <Slack name="slack"
            channel="#mule-activity" 
-           webhookUrl="https://hooks.slack.com/services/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"
+           webhookUrl="${webhook-url}"
            username="${application_name} ${sys:mule.env}">            
            <PatternLayout pattern="%d [%t] %-5p %c - %m%n" />            
     </Slack>
